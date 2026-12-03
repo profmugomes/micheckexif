@@ -1,17 +1,21 @@
 # MiCheckExif
 
-MiCheckExif é um frontend para o exiftool, com ele você pode visualizar dados exif e remover dados exif de imagens.
+MiCheckExif checks and removes data from files through exiftool.
 
-## Informações
+### Links to Third-Party Resources Used
 
- - [Repositório MiCheckExif](https://github.com/profmugomes/micheckexif)
+- https://exiftool.org
 
-## Requerimento do Sistema
+## Information
+
+ - [Repository MiCheckExif](https://github.com/profmugomes/micheckexif)
+
+## System Requirement
 
 ### Linux
 
-- Lubuntu 24.04 LTS ou superior
-- Dependencias do Gambas3, gambas3-gb-gtk3-x11 e libimage-exiftool-perl
+- Ubuntu 26.04 or higher
+- libimage-exiftool-perl
 
 ## 👤 Autor
 
@@ -27,7 +31,7 @@ MiCheckExif é um frontend para o exiftool, com ele você pode visualizar dados 
 
 The MiCheckExif is provided under:
 
-[SPDX-License-Identifier: GPL-2.0-only](https://github.com/profmugomes/micheckexif/blob/main/LICENSE)
+[SPDX-License-Identifier: GPL-2.0-only](https://spdx.org/licenses/GPL-2.0-only.html)
 
 Beign under the terms of the GNU General Public License version 2 only.
 
