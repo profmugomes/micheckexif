@@ -15,6 +15,7 @@ MiCheckExif checks and removes data from files through exiftool.
 ### Linux
 
 - Ubuntu 26.04 or higher
+- Graphics: GPU with OpenGL support (required for 3D acceleration)
 - libimage-exiftool-perl
 
 ## 👤 Autor
