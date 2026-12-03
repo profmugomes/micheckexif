@@ -1,10 +1,9 @@
 module profmugomes/micheckexif
 
-go 1.27.3
+go 1.27.4
 
 require (
-	fyne.io/fyne/v2 v2.8.2
-	github.com/mugomes/mglang v1.0.3
+	fyne.io/fyne/v2 v2.8.3
 	github.com/profmugomes/mgcolumnview/v3 v3.0.0
 	github.com/profmugomes/mgdialogbox/v3 v3.0.0
 	github.com/profmugomes/mglang/v3 v3.0.0
